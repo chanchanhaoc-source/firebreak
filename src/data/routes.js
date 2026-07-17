@@ -1,0 +1,53 @@
+export const routes = [
+  {
+    id: "route_a",
+    name: "Route A",
+    label: "Industrial Cut",
+    passes: "Industrial road, smoke corridor, east ridge",
+    distance: "9.4 miles",
+    eta: "Fastest",
+    riskLabel: "High",
+    risk: 82,
+    progress: 0,
+    description: "Shortest route. It cuts through the industrial district closest to the active smoke column.",
+    score: 8,
+    videoLabel: "Industrial corridor escape sequence",
+    videoImage: "/images/backgrounds/escape/route-a-industrial.png",
+    approachImage: "/images/backgrounds/approach/route-a-approach.png",
+    overlay: "M240,600 C330,562 405,525 468,488 C540,445 590,376 627,316 C650,277 672,252 704,232"
+  },
+  {
+    id: "route_b",
+    name: "Route B",
+    label: "Fire Edge Road",
+    passes: "Golf road, north lake, fire-zone edge",
+    distance: "10.7 miles",
+    eta: "Moderate",
+    riskLabel: "Moderate",
+    risk: 54,
+    progress: 0,
+    description: "Second-shortest route. It tracks the edge of the fire zone with better road continuity.",
+    score: 18,
+    videoLabel: "Fire-edge escape sequence",
+    videoImage: "/images/backgrounds/escape/route-b-fire-edge.png",
+    approachImage: "/images/backgrounds/approach/route-b-approach.png",
+    overlay: "M240,600 C232,520 247,437 282,350 C318,260 405,213 505,214 C589,214 645,226 704,232"
+  },
+  {
+    id: "route_c",
+    name: "Route C",
+    label: "Outer Detour",
+    passes: "South cutoff, canyon trees, verified road",
+    distance: "13.2 miles",
+    eta: "Longest",
+    riskLabel: "Low",
+    risk: 26,
+    progress: 0,
+    description: "Longest route. It avoids the industrial road and stays farthest from the fire edge.",
+    score: 25,
+    videoLabel: "Outer detour escape sequence",
+    videoImage: "/images/backgrounds/escape/route-c-detour.png",
+    approachImage: "/images/backgrounds/approach/route-c-approach.png",
+    overlay: "M240,600 C340,682 494,684 615,608 C723,540 785,443 776,356 C770,295 746,255 704,232"
+  }
+];
