@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Analytics } from "@vercel/analytics/react";
+import AssetPreloader from "./components/AssetPreloader.jsx";
 import CinematicBriefing from "./screens/CinematicBriefing.jsx";
 import CriticalEvent from "./screens/CriticalEvent.jsx";
 import EmergencyTV from "./screens/EmergencyTV.jsx";
@@ -243,6 +244,7 @@ export default function App() {
 
   return (
     <div className="site-shell text-white">
+      <AssetPreloader />
       <section id="hook" className="site-section">
         <Hook onNext={() => scrollToSection("briefing")} />
       </section>
