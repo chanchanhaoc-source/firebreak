@@ -11,6 +11,7 @@ export const priorityImages = [
 ];
 
 export const deferredImages = [
+  ...routes.map((route) => route.approachImage),
   ...routes.map((route) => route.videoImage),
   "/images/backgrounds/critical-event-forest-empty.png",
   "/images/backgrounds/critical-event-forest-robert-v2.png",

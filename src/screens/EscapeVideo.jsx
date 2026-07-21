@@ -3,7 +3,7 @@ export default function EscapeVideo({ selectedRoute, health, onNext }) {
   return (
     <main className="game-page">
       <section className="game-frame escape-scene">
-        <img className="scene-bg" src={selectedRoute.videoImage} alt={selectedRoute.videoLabel} />
+        <img className="scene-bg" src={selectedRoute.approachImage} alt={selectedRoute.videoLabel} />
         <div className="escape-ui-left">
           <strong>Health {health}%</strong>
           <strong>Smoke {smoke}</strong>
